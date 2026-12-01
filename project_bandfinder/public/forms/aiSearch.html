@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Search (NL → SQL)</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div style="max-width: 900px; margin: 40px auto; padding: 0 16px;">
+    <h1>Search using AI (Natural Language -> SQL)</h1>
+    <p>Γράψε φυσική γλώσσα και θα δεις το SQL query + αποτελέσματα από τη βάση.</p>
+
+    <div style="display:flex; gap:8px; flex-wrap:wrap; margin: 12px 0;">
+      <button type="button" data-q="μπάντες στο Ηράκλειο που να παίζουν rock"
+        style="padding:10px 12px; border-radius:8px; cursor:pointer;">Example 1</button>
+      <button type="button" data-q="public events στα Χανιά"
+        style="padding:10px 12px; border-radius:8px; cursor:pointer;">Example 2</button>
+      <button type="button" data-q="μπάντες που δημιουργήθηκαν μετά το 2015"
+        style="padding:10px 12px; border-radius:8px; cursor:pointer;">Example 3</button>
+    </div>
+
+    <textarea id="question"
+      style="width:100%; min-height:120px; padding:12px; border-radius:10px; border:1px solid #ccc;"></textarea>
+
+    <div style="margin-top: 10px;">
+      <button id="searchBtn"
+        style="padding:10px 16px; border:0; border-radius:8px; cursor:pointer;">
+        AI Search
+      </button>
+    </div>
+
+    <h2 style="margin-top:18px;">Generated SQL</h2>
+    <pre id="sql"
+      style="white-space: pre-wrap; padding:12px; border-radius:10px; border:1px solid #ccc; min-height:60px;"></pre>
+
+    <h2 style="margin-top:18px;">Results</h2>
+    <div id="results"
+      style="overflow:auto; border:1px solid #ccc; border-radius:10px; padding:12px; min-height:80px;"></div>
+
+    <p style="margin-top:16px;">
+      <a href="/" style="text-decoration:none;">← Back to Home</a>
+    </p>
+  </div>
+
+  <script src="/aiSearch.js"></script>
+</body>
+</html>

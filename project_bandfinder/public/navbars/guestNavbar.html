@@ -1,0 +1,53 @@
+<nav class="navbar navbar-expand-lg navbar-light  px-3 align-items-center border-bottom">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images/bf_logo_cp.png" alt="Logo" class="logo-img ms-5" />
+        <span class="logo-left ms-2">Band</span><span class="logo-right">Finder</span>
+    </a>
+
+    <div class="collapse navbar-collapse align-items-center mt-2" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-3 gap-lg-3">
+            <li class="nav-item">
+                <a class="nav-link fs-5 gap-1" href="#" guest-action="home">Home</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link fs-5" href="#" guest-action="bands">View Bands</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link fs-5" href="#" guest-action="events">View Events</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link fs-5" href="#" guest-action="events-map">View on Map</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link fs-5" href="/forms/llmMusic.html">Search using AI(LLM)</a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link fs-5" href="/forms/aiSearch.html">Search using AI(SQL)</a>
+            </li>
+        </ul>
+
+        <ul class="navbar-nav ms-auto px-5 gap-3">
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle fs-5" href="#" role="button" data-bs-toggle="dropdown">
+                    Login
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item fs-5" href="#" onclick="loadUserLogin()">Login as User</a></li>
+                    <li><a class="dropdown-item fs-5" href="#" onclick="loadBandLogin()"">Login as Band</a></li>
+                    <li><a class=" dropdown-item fs-5" href="#" onclick="loadAdminLogin()">Login as Admin</a></li>
+                </ul>
+            </li>
+
+
+            <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle fs-5" href="#" role="button" data-bs-toggle="dropdown">
+                    Sign up
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end">
+                    <li><a class="dropdown-item fs-5" href="#" onclick="loadUserForm()">Register as User</a></li>
+                    <li><a class="dropdown-item fs-5" href="#" onclick="loadBandForm()">Register as Band</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</nav>

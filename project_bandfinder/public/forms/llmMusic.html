@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Music LLM</title>
+
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div style="max-width: 900px; margin: 40px auto; padding: 0 16px;">
+    <h1>LLM, Ερωτήσεις για Μουσική</h1>
+    <p>Γράψε μια ερώτηση σχετική με μουσική και πάρε απάντηση από το Gemini.</p>
+
+    <div style="display:flex; gap:8px; flex-wrap:wrap; margin: 12px 0;">
+      <button class="btn-brand" style="padding:10px 12px; border:0; border-radius:8px; cursor:pointer;"
+        data-q="Ποια είναι η διαφορά major και minor κλίμακας;">
+        Example 1
+      </button>
+
+      <button class="btn-brand" style="padding:10px 12px; border:0; border-radius:8px; cursor:pointer;"
+        data-q="Πρότεινέ μου 5 rock μπάντες από την δεκαετία του 90.">
+        Example 2
+      </button>
+
+      <button class="btn-brand" style="padding:10px 12px; border:0; border-radius:8px; cursor:pointer;"
+        data-q="Τι είναι το tempo και πώς το μετράμε;">
+        Example 3
+      </button>
+    </div>
+
+    <textarea id="prompt"
+      style="width:100%; min-height:140px; padding:12px; border-radius:10px; border:1px solid #ccc;"></textarea>
+
+    <div style="margin-top: 10px;">
+      <button id="generateBtn"
+        class="btn-brand"
+        style="padding:10px 16px; border:0; border-radius:8px; cursor:pointer;">
+        Ρώτα το LLM
+      </button>
+    </div>
+
+    <h2 style="margin-top: 18px;">Απάντηση</h2>
+    <pre id="response"
+      style="white-space: pre-wrap; padding:12px; border-radius:10px; border:1px solid #ccc; min-height: 90px;"></pre>
+
+    <p style="margin-top:16px;">
+      <a href="/" style="text-decoration:none;">← Back to Home</a>
+    </p>
+  </div>
+
+  <script src="/llmMusic.js"></script>
+</body>
+</html>

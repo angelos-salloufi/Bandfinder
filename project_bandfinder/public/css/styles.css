@@ -1,0 +1,31 @@
+body {
+    font-family: 'Manrope', sans-serif;
+}
+
+.btn-brand {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #4f46e5;
+  --bs-btn-border-color: #4f46e5;
+
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4338ca;
+  --bs-btn-hover-border-color: #4338ca;
+
+  --bs-btn-active-bg: #3730a3;
+  --bs-btn-active-border-color: #3730a3;
+}
+
+.logo-img {
+    height: 70px;
+    width: auto;
+}
+
+.logo-left {
+    font-size: 3rem;
+    color: #ff6a00;
+}
+
+.logo-right {
+    font-size: 3rem;
+    color: #4f46e5;  /* or ee0979 */
+}

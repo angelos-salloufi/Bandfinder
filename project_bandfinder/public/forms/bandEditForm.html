@@ -1,0 +1,139 @@
+<div class="row">
+  <!-- LEFT -->
+    <div class="col-12 col-lg-12">
+        <div class="card">
+            <div class="card-body">
+                <form id="band-edit-form" onsubmit="updateBand(this); return false;">
+            <h1 class = "text-center mb-4">Επεξεργασία <span style="color: #ff6a00;">Στοιχείων</span></h1>
+
+            <!--
+            <div class="row mb-3">
+                <label for="username" class="col-sm-3 col-form-label">Username:</label>
+                
+                <div class="col-sm-9">
+                    <input type="text"  class="form-control" id="username" name="username" required pattern="[a-zA-Z].*.{6,}"
+                        title="username has to start with a latin character, and contain at least 6 characters">
+                </div>
+            </div>        
+
+            <div class="row mb-3">
+                <label for="email" class="col-sm-3 col-form-label">Email:</label>
+                
+                <div class="col-sm-9">
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+            </div>
+            -->
+            
+            <div class="row mb-3">
+                <label for="password" class="col-sm-3 col-form-label">Κωδικός χρήστη:</label>
+                <div class="col-sm-6">
+                    <input type="password" class="form-control" id="password" name="password" required
+                        pattern="(?=.*\d)(?=.*[A-Z])(?=.*[!@#$%^&*]).{8,14}"
+                        title="password must contain at least a digit, a symbol and a capital letter [8,14]"
+                        onchange = "checkPassword();isPassword_safe()">
+                </div>
+                <div class="col-sm-3 mt-2 mt-sm-0">
+                    <button type="button" class="btn btn-brand w-100" id="togglePass" onclick="showPass()"> Toggle
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="row mb-3 align-items-center">
+                <label for="cfpassword" class="col-sm-3 col-form-label">Επιβεβαίωση κωδ.:</label>
+                <div class="col-sm-6">
+                    <input type="password" class="form-control" id="cfpassword" name="cfpassword" required
+                        pattern="(?=.*\d)(?=.*[A-Z])(?=.*[!@#$%^&*]).{8,14}"
+                        title="password must contain at least a digit, a symbol and a capital letter [8,14]"
+                        onchange = "checkPassword()">
+                </div>
+
+                <div class="col-sm-3 ">
+                    <small id = "message" class="text-nowrap"></small> 
+                    <small id="passwords_strength"></small>
+                </div>    
+            </div>
+
+            <div class="row mb-3">
+                <label for="band_name" class="col-sm-3 col-form-label">Όνομα Μπάντας:</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="band_name" name="band_name" required pattern=".{3,30}" title="Band name [3,30]">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label for="music_genres" class="col-sm-3 col-form-label">Είδη Μουσικής:</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="music_genres" name="music_genres" required pattern=".{2,200}" title="music genres[2,200]">
+                </div>
+            </div>
+            
+            <div class="row mb-3">
+                <label for="band_description" class="col-sm-3 col-form-label text-nowrap">Περιγραφή Μπάντας:</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="band_description" name="band_description" required pattern=".{3,1000}"
+                    title="band description [3,1000]">
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <label for="members_number" class="col-sm-3 col-form-label">Αριθμός μελών: </label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control" id="members_number" name="members_number" min="1" max="10" title="1 to 10" required>
+                </div>
+            </div>
+            
+            
+            <div class="row mb-3">
+                <label for="foundedYear" class="col-sm-3 col-form-label">Χρονιά Ίδρυσης: </label>
+                <div class="col-sm-9">
+                    <input type="number" class="form-control" id="foundedYear" name="foundedYear" min="1960" title="1960 min" required>
+                </div>
+            </div>
+
+
+            <div class="row mb-3">
+                <label for="band_city" class="col-sm-3 col-form-label">Πόλη Μπάντας:</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="band_city" name="band_city" required pattern=".{3,30}"
+                    title="must contain [3,30] characters">
+                </div>
+            </div>
+            
+
+            <div class="row mb-3">
+                <label for="telephone" class="col-sm-3 col-form-label">Κινητό Τηλέφωνο:</label>
+                <div class="col-sm-9">
+                    <input type="text" class="form-control" id="telephone" name="telephone" required pattern="\d{10,14}" title="a number with 10-14 digits">
+                </div>
+            </div>
+            
+            
+            <div class="row mb-3">
+                <label for="webpage" class="col-sm-3 col-form-label">Webpage Link: </label>
+                <div class="col-sm-9">
+                    <input type="url" class="form-control" id="webpage" name="webpage" required>
+                </div>
+            </div>
+
+
+            <div class="row mb-3">
+                <label for="photo" class="col-sm-3 col-form-label">Photo Link: </label>
+                <div class="col-sm-9">
+                    <input type="url" class="form-control" id="photo" name="photo" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <button name="button" class="btn btn-brand" type="submit" value="sbm">Αποθήκευση αλλαγών</button>
+            </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- RIGHT -->
+    <div class="col-12 col-lg-1">
+        <div id="band-profile-preview"></div>
+    </div>
+</div>
